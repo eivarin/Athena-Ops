@@ -5,3 +5,4 @@ resources:
   - ./namespace.yml
   - ./longhorn/ks.yml
   - ./openebs/ks.yml
+  - ./volsync/ks.yml

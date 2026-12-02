@@ -1,0 +1,25 @@
+---
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: volsync
+spec:
+  interval: 5m
+  timeout: 15m
+  chartRef:
+    kind: OCIRepository
+    name: volsync
+    namespace: flux-system
+  install:
+    createNamespace: true
+    crds: CreateReplace
+    remediation:
+        retries: 3
+  upgrade:
+    crds: CreateReplace
+    remediation:
+        retries: 3
+  values:
+    manageCRDs: true
+    metrics:
+      disableAuth: true
