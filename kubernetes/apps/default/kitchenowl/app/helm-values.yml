@@ -16,7 +16,7 @@ controllers:
       app:
         image:
           repository: tombursch/kitchenowl
-          tag: v0.8.1
+          tag: v0.9.1
           pullPolicy: IfNotPresent
 
         env:
