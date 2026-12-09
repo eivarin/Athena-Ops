@@ -69,7 +69,7 @@
         "valkey",
         "redis"
       ],
-      "matchUpdateTypes": ["major", "minor"],
+      "matchUpdateTypes": ["major", "minor", "patch"],
       "automerge": false
     },
     {
