@@ -17,7 +17,7 @@ spec:
     metadata:
       annotations:
         lbipam.cilium.io/ips: 10.0.2.201
-  image: ghcr.io/aaronspruit/crunchy-postgres-vectorchord:ubi9-17.10-2621
+  image: ghcr.io/aaronspruit/crunchy-postgres-vectorchord:ubi9-17.12-2647
   
   config:
     parameters:
